@@ -249,6 +249,8 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "09-Manage-Unique-Flight-Tim
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "10-Manage-Tags-in-a-Blogging-Platform", "08-HashTable-SortedList-SortedSet\10-Manage-Tags-in-a-Blogging-Platform\10-Manage-Tags-in-a-Blogging-Platform.csproj", "{016F56F0-79B3-4DF2-9857-9648C96C7D24}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "11-Autocomplete-Suggestions", "08-HashTable-SortedList-SortedSet\11-Autocomplete-Suggestions\11-Autocomplete-Suggestions.csproj", "{642F61C9-74F3-4451-A646-73D329174D82}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -663,6 +665,10 @@ Global
 		{016F56F0-79B3-4DF2-9857-9648C96C7D24}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{016F56F0-79B3-4DF2-9857-9648C96C7D24}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{016F56F0-79B3-4DF2-9857-9648C96C7D24}.Release|Any CPU.Build.0 = Release|Any CPU
+		{642F61C9-74F3-4451-A646-73D329174D82}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{642F61C9-74F3-4451-A646-73D329174D82}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{642F61C9-74F3-4451-A646-73D329174D82}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{642F61C9-74F3-4451-A646-73D329174D82}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
@@ -770,6 +776,7 @@ Global
 		{D97DAF79-C0E1-460F-98EE-124E82242483} = {18AA31DE-AA4F-4C85-A2D1-C1A8D7A2348A}
 		{598310E6-6B5E-485F-ABD4-C8F472E9CC65} = {18AA31DE-AA4F-4C85-A2D1-C1A8D7A2348A}
 		{016F56F0-79B3-4DF2-9857-9648C96C7D24} = {18AA31DE-AA4F-4C85-A2D1-C1A8D7A2348A}
+		{642F61C9-74F3-4451-A646-73D329174D82} = {18AA31DE-AA4F-4C85-A2D1-C1A8D7A2348A}
 	EndGlobalSection
 	GlobalSection(ExtensibilityGlobals) = postSolution
 		SolutionGuid = {E87C3104-0B62-4876-A340-72D291946069}

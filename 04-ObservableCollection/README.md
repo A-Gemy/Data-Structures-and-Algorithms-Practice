@@ -2,17 +2,44 @@
 
 This folder contains 7 C# console problems focused on practicing ObservableCollection.
 
-The goal of this category is to understand how ObservableCollection notifies when items are added, removed, replaced, moved, or cleared, which is useful for dynamic data and UI updates.
+The goal of this category is to understand collection change notifications and event-driven programming by reacting to changes in dynamic collections.
 
 ## Problems
 
-- OC-01 Dynamic list of students in a classroom
-- OC-02 Shopping cart for an e-commerce app
-- OC-03 Real-time stock prices
-- OC-04 Task management system
-- OC-05 Live chat application
-- OC-06 Dynamic weather updates
-- OC-07 Real-time notification system
+1. **OC-01 — Dynamic List of Students**
+   - Manage a student list and handle Add, Remove, Replace, Move, and Reset notifications.
+
+2. **OC-02 — Shopping Cart for an E-commerce App**
+   - Manage cart items using ObservableCollection<CartItem> and respond to collection changes.
+
+3. **OC-03 — Real-Time Stock Prices**
+   - Simulate stock-price entries and display notifications whenever a new entry is added.
+
+4. **OC-04 — Task Management System**
+   - Manage tasks and respond to additions, removals, replacements, moves, and clearing operations.
+
+5. **OC-05 — Live Chat Application**
+   - Simulate a chat message collection and display a notification whenever a new message is added.
+
+6. **OC-06 — Dynamic Weather Updates**
+   - Simulate weather updates and display each new update when it is added to the collection.
+
+7. **OC-07 — Real-Time Notification System**
+   - Manage notifications and display a message whenever a new notification is added.
+
+## Concepts Practiced
+
+- ObservableCollection<T>.
+- CollectionChanged event.
+- INotifyCollectionChanged interface.
+- Event subscription and event handlers.
+- NotifyCollectionChangedEventArgs.
+- NotifyCollectionChangedAction values.
+- Add, Remove, Replace, Move, and Reset operations.
+- Accessing NewItems and OldItems.
+- Event-driven programming.
+- Working with collections of custom objects.
+- Displaying and reacting to dynamic collection changes.
 
 ## How to Run
 

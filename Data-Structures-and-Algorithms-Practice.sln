@@ -228,6 +228,9 @@ EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "12-Integer-To-BitArray", "07-BitArray\12-Integer-To-BitArray\12-Integer-To-BitArray.csproj", "{9802AB0F-039E-4BAA-A9DD-994F3381BBF3}"
 EndProject
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "08-HashTable-SortedList-SortedSet", "08-HashTable-SortedList-SortedSet", "{18AA31DE-AA4F-4C85-A2D1-C1A8D7A2348A}"
+	ProjectSection(SolutionItems) = preProject
+		08-HashTable-SortedList-SortedSet\README.md = 08-HashTable-SortedList-SortedSet\README.md
+	EndProjectSection
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "01-Copy-Hashtable", "08-HashTable-SortedList-SortedSet\01-Copy-Hashtable\01-Copy-Hashtable.csproj", "{4A43517A-451C-4CC1-AEF2-6F600A54F321}"
 EndProject

@@ -264,6 +264,8 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "01-File-System-Organization
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "02-Hierarchical-Employee-Management", "09-Trees\02-Hierarchical-Employee-Management\02-Hierarchical-Employee-Management.csproj", "{93D3B344-B12B-463C-8CD1-C275B0266D7C}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "03-Directory-Size-Calculation", "09-Trees\03-Directory-Size-Calculation\03-Directory-Size-Calculation.csproj", "{A9428A57-0EA7-48AD-8B99-629CA59E568E}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -698,6 +700,10 @@ Global
 		{93D3B344-B12B-463C-8CD1-C275B0266D7C}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{93D3B344-B12B-463C-8CD1-C275B0266D7C}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{93D3B344-B12B-463C-8CD1-C275B0266D7C}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A9428A57-0EA7-48AD-8B99-629CA59E568E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A9428A57-0EA7-48AD-8B99-629CA59E568E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A9428A57-0EA7-48AD-8B99-629CA59E568E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A9428A57-0EA7-48AD-8B99-629CA59E568E}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
@@ -810,6 +816,7 @@ Global
 		{D7126AA3-2577-41E2-8104-EF2CC7409BC4} = {18AA31DE-AA4F-4C85-A2D1-C1A8D7A2348A}
 		{61C90A70-0506-45C2-910E-D3FBC519E761} = {501E5EA6-FF57-4122-B72C-DA9F92AE3D91}
 		{93D3B344-B12B-463C-8CD1-C275B0266D7C} = {501E5EA6-FF57-4122-B72C-DA9F92AE3D91}
+		{A9428A57-0EA7-48AD-8B99-629CA59E568E} = {501E5EA6-FF57-4122-B72C-DA9F92AE3D91}
 	EndGlobalSection
 	GlobalSection(ExtensibilityGlobals) = postSolution
 		SolutionGuid = {E87C3104-0B62-4876-A340-72D291946069}

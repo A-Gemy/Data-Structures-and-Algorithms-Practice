@@ -266,6 +266,8 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "02-Hierarchical-Employee-Ma
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "03-Directory-Size-Calculation", "09-Trees\03-Directory-Size-Calculation\03-Directory-Size-Calculation.csproj", "{A9428A57-0EA7-48AD-8B99-629CA59E568E}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "04-Priority-Scheduling", "09-Trees\04-Priority-Scheduling\04-Priority-Scheduling.csproj", "{9C330CBE-4AC8-43CD-BBAB-855F964CD906}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -704,6 +706,10 @@ Global
 		{A9428A57-0EA7-48AD-8B99-629CA59E568E}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{A9428A57-0EA7-48AD-8B99-629CA59E568E}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{A9428A57-0EA7-48AD-8B99-629CA59E568E}.Release|Any CPU.Build.0 = Release|Any CPU
+		{9C330CBE-4AC8-43CD-BBAB-855F964CD906}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9C330CBE-4AC8-43CD-BBAB-855F964CD906}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9C330CBE-4AC8-43CD-BBAB-855F964CD906}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9C330CBE-4AC8-43CD-BBAB-855F964CD906}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
@@ -817,6 +823,7 @@ Global
 		{61C90A70-0506-45C2-910E-D3FBC519E761} = {501E5EA6-FF57-4122-B72C-DA9F92AE3D91}
 		{93D3B344-B12B-463C-8CD1-C275B0266D7C} = {501E5EA6-FF57-4122-B72C-DA9F92AE3D91}
 		{A9428A57-0EA7-48AD-8B99-629CA59E568E} = {501E5EA6-FF57-4122-B72C-DA9F92AE3D91}
+		{9C330CBE-4AC8-43CD-BBAB-855F964CD906} = {501E5EA6-FF57-4122-B72C-DA9F92AE3D91}
 	EndGlobalSection
 	GlobalSection(ExtensibilityGlobals) = postSolution
 		SolutionGuid = {E87C3104-0B62-4876-A340-72D291946069}
